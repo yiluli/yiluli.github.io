@@ -2,18 +2,26 @@
 permalink: /
 title: ""
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-Hi there. I'm Jiarui Y. Li, a PhD student in the [Electrical Engineering and Computer Science](https://eecs.engin.umich.edu/) Department at [the University of Michigan, Ann Arbor](https://umich.edu/), supervised by [Prof. Morley Mao](https://web.eecs.umich.edu/~zmao/). I also work closely with [Prof. Qingzhao Zhang](https://zqzqz.github.io/). My research centers on the **robustness and security of robotics and embodied AI in the physical world** — the learning-enabled systems that perceive, reason, and act through real sensors and actuators, where failures carry physical consequences rather than staying confined to the digital domain. I study how vulnerabilities propagate across the perception-to-control pipeline of physically deployed autonomous systems, from drones and self-driving vehicles to robotic manipulators. I build principled methods to stress-test and harden modern learning-based components under real-world, adversarial, and safety-critical conditions.
+I'm Jiarui Y. Li, a Ph.D. candidate in Computer Science and Engineering at the [University of Michigan, Ann Arbor](https://umich.edu/). I work on **robotics, computer vision, and embodied AI** with [Prof. Z. Morley Mao](https://web.eecs.umich.edu/~zmao/). I also collaborate closely with [Prof. Qingzhao Zhang](https://zqzqz.github.io/).
 
-I hold an MSc degree in Artificial Intelligence Engineering - Information Security from the Information Networking Institute at [Carnegie Mellon University](https://www.cmu.edu), where my focus on the robustness and security of learning systems first took shape. Working with [Prof. Carlee Joe-Wong](https://www.andrew.cmu.edu/user/cjoewong/) and [Prof. Gauri Joshi](https://www.andrew.cmu.edu/user/gaurij/), I studied how adversarial and distributed conditions undermine the reliability of machine learning — a question I now pursue in physically embodied systems.
+## Research
 
-Prior to this, I obtained my Bachelor's degree in Computer Science and Engineering from [the Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en) in 2022. I also interned at Tencent AI Lab for one year, mentored by [Dr. Wenxiang Jiao](https://wxjiao.github.io/). 
+I study how perception shapes the decisions of robots and autonomous vehicles. I’m particularly interested in how learned policies generalize to new environments and how well simulation predicts real-world performance.
 
-🏀 I love sports, especially basketball :) <br>
+[Banshee (IEEE S&P 2026)](https://jbbrewing.github.io/banshee/) · [Code](https://github.com/U1ltra/Banshee)
+
+## Background
+
+I earned my M.S. in Artificial Intelligence Engineering – Information Security at [Carnegie Mellon University](https://www.cmu.edu/), where I worked with [Prof. Carlee Joe-Wong](https://www.andrew.cmu.edu/user/cjoewong/) and [Prof. Gauri Joshi](https://www.andrew.cmu.edu/user/gaurij/) on federated learning and distributed optimization.
+
+I received my B.Eng. in Computer Science and Engineering from [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en) in 2022. I also spent a year at Tencent AI Lab working on multilingual machine translation with [Dr. Wenxiang Jiao](https://wxjiao.github.io/).
+
+🏀 Outside the lab, I love playing basketball.
 <!-- 🎹 Piano learner <br>
 📜 Favourite quote 《诫子书》<br> -->
 <!-- 📖 Recent reading *El Amor En Los Tiempos Del Colera* <br> -->
